@@ -25,4 +25,4 @@ i9.;k=Qs7Hx',YA
 Автор
 
 MosinNagant1
-Github https://github.com/MosinNagant1
+Github https://github.com/MosinNagantWorks
